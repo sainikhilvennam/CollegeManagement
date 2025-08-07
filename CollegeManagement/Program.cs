@@ -14,7 +14,7 @@ namespace CollegeManagement
             // Create
             Student newStudent = new Student
             {
-                Name = "John Doe",
+                Name = "John",
                 Email = "john@example.com",
                 Age = 20,
                 Course = "Computer Science",
